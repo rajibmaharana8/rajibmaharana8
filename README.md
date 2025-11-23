@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <h1 align="center">Hi 👋, I'm <span style="color:#ff6347;">Rajib Kumar</span></h1>
 <h3 align="center">🚀 Learning • Building • Exploring | Data Scientist in the Making 🇮🇳</h3>
